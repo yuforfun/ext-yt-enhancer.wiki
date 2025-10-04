@@ -12,7 +12,10 @@ Welcome to the youtube_enhancer wiki!
 * **[[1. 安裝指南 (Installation Guide)]]**
     * 學習如何設定後端服務與安裝前端擴充功能。
 
-* **[[2. 快速入門 (Quick Start)]]**
+* **[[2. 快速入門(windows) (Quick Start)]]**
+    * 用不到一分鐘的時間，完成所有設定並開始使用。
+
+* **[[2. 快速入門(Mac) (Quick Start for mac)]]**
     * 用不到一分鐘的時間，完成所有設定並開始使用。
 
 * **[[3. 功能詳解 (Detailed Features)]]**
