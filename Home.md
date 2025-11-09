@@ -38,18 +38,23 @@
 
 ## 第 2 部分：安裝擴充功能 (僅支援Chrome，本專案不保證其他瀏覽器可用)
 
-1.  **取得檔案**：
-    * 從本專案的 Release 頁面下載最新的擴充功能 `zip` 壓縮檔。
-2.  **解壓縮**：
-    * 將 `zip` 檔案解壓縮到一個您**不會刪除或移動**的永久資料夾（例如 `D:\MyExtensions\YT-Enhancer`）。
-3.  **開啟擴充功能頁面**：
-    * 在瀏覽器網址列輸入 `chrome://extensions` 並前往。
-4.  **開啟開發人員模式**：
-    * 在頁面右上角，**打開「開發人員模式」** 開關。
-5.  **載入擴充功能**：
-    * 點擊左上角的**「載入未封裝項目」**按鈕。
-    * 在跳出的檔案選擇視窗中，選擇您在**步驟 2** 中解壓縮的**整個資料夾**（即包含 `manifest.json` 的資料夾）。
-    * 安裝成功後，您會在頁面上看到「YouTube 字幕增強器」。
+### 方式一：從 Chrome Web Store 安裝 (建議)
+
+您可以直接從 Chrome Web Store 安裝穩定版本，享受自動更新的便利。
+
+* **[點此前往 Chrome Web Store 進行安裝](https://chrome.google.com/webstore/detail/oaklppenkdpldnacibpedgfmaieabnaa)**
+
+---
+
+### 方式二：手動安裝開發者版本 (最新功能)
+
+如果您想體驗 GitHub 上的最新功能（或 CWS 尚未通過審核的 Bug 修復），您可以從 [GitHub Releases 頁面](https://github.com/yuforfun/youtube_enhancer/releases) 下載最新的 `.zip` 檔並手動載入。
+
+1.  下載 `YouTube_Subtitle_Extension_vX.X.X.zip`。
+2.  解壓縮檔案。
+3.  前往 Chrome 的 `chrome://extensions` 頁面。
+4.  開啟「開發人員模式」。
+5.  點選「載入未封裝項目」，並選擇您剛剛解壓縮的資料夾。
 
 ---
 
